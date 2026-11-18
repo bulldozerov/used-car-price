@@ -3,7 +3,7 @@ venv/
 .venv/
 env/
 .conda/
-used-car-price/
+.used-car-price/
 
 # Python cache & artifacts
 __pycache__/
