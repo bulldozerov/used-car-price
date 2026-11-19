@@ -1,0 +1,902 @@
+{
+  "toyota": {
+    "id": 176,
+    "name": "Toyota"
+  },
+  "hyundai": {
+    "id": 79,
+    "name": "Hyundai"
+  },
+  "mercedes-benz": {
+    "id": 116,
+    "name": "Mercedes-Benz"
+  },
+  "vaz": {
+    "id": 215,
+    "name": "ВАЗ (Lada)"
+  },
+  "bmw": {
+    "id": 18,
+    "name": "BMW"
+  },
+  "kia": {
+    "id": 92,
+    "name": "Kia"
+  },
+  "lexus": {
+    "id": 99,
+    "name": "Lexus"
+  },
+  "volkswagen": {
+    "id": 184,
+    "name": "Volkswagen"
+  },
+  "nissan": {
+    "id": 127,
+    "name": "Nissan"
+  },
+  "mitsubishi": {
+    "id": 123,
+    "name": "Mitsubishi"
+  },
+  "audi": {
+    "id": 10,
+    "name": "Audi"
+  },
+  "chevrolet": {
+    "id": 35,
+    "name": "Chevrolet"
+  },
+  "subaru": {
+    "id": 166,
+    "name": "Subaru"
+  },
+  "gaz": {
+    "id": 216,
+    "name": "ГАЗ"
+  },
+  "mazda": {
+    "id": 113,
+    "name": "Mazda"
+  },
+  "honda": {
+    "id": 76,
+    "name": "Honda"
+  },
+  "changan": {
+    "id": 4297,
+    "name": "Changhe"
+  },
+  "daewoo": {
+    "id": 42,
+    "name": "Daewoo"
+  },
+  "opel": {
+    "id": 130,
+    "name": "Opel"
+  },
+  "ford": {
+    "id": 63,
+    "name": "Ford"
+  },
+  "renault": {
+    "id": 147,
+    "name": "Renault"
+  },
+  "land-rover": {
+    "id": 97,
+    "name": "Land Rover"
+  },
+  "skoda": {
+    "id": 159,
+    "name": "Skoda"
+  },
+  "chery": {
+    "id": 34,
+    "name": "Chery"
+  },
+  "geely": {
+    "id": 67,
+    "name": "Geely"
+  },
+  "infiniti": {
+    "id": 80,
+    "name": "Infiniti"
+  },
+  "byd": {
+    "id": 26,
+    "name": "BYD"
+  },
+  "haval": {
+    "id": 290,
+    "name": "Haval"
+  },
+  "jetour": {
+    "id": 4231,
+    "name": "Jetour"
+  },
+  "jac": {
+    "id": 87,
+    "name": "JAC"
+  },
+  "uaz": {
+    "id": 227,
+    "name": "УАЗ"
+  },
+  "porsche": {
+    "id": 139,
+    "name": "Porsche"
+  },
+  "zeekr": {
+    "id": 4239,
+    "name": "Zeekr"
+  },
+  "li": {
+    "id": 4233,
+    "name": "Li"
+  },
+  "suzuki": {
+    "id": 167,
+    "name": "Suzuki"
+  },
+  "ssang-yong": {
+    "id": 165,
+    "name": "SsangYong"
+  },
+  "peugeot": {
+    "id": 135,
+    "name": "Peugeot"
+  },
+  "ravon": {
+    "id": 3689,
+    "name": "Ravon"
+  },
+  "deepal": {
+    "id": 4472,
+    "name": "Deepal"
+  },
+  "cadillac": {
+    "id": 28,
+    "name": "Cadillac"
+  },
+  "exeed": {
+    "id": 4225,
+    "name": "EXEED"
+  },
+  "jeep": {
+    "id": 89,
+    "name": "Jeep"
+  },
+  "dodge": {
+    "id": 51,
+    "name": "Dodge"
+  },
+  "faw": {
+    "id": 59,
+    "name": "FAW"
+  },
+  "tank": {
+    "id": 4259,
+    "name": "Tank"
+  },
+  "lifan": {
+    "id": 101,
+    "name": "Lifan"
+  },
+  "zaz": {
+    "id": 217,
+    "name": "ЗАЗ"
+  },
+  "volvo": {
+    "id": 185,
+    "name": "Volvo"
+  },
+  "gac": {
+    "id": 4188,
+    "name": "GAC"
+  },
+  "chrysler": {
+    "id": 36,
+    "name": "Chrysler"
+  },
+  "tesla": {
+    "id": 172,
+    "name": "Tesla"
+  },
+  "genesis": {
+    "id": 3815,
+    "name": "Genesis"
+  },
+  "hummer": {
+    "id": 78,
+    "name": "Hummer"
+  },
+  "omoda": {
+    "id": 4308,
+    "name": "OMODA"
+  },
+  "jaguar": {
+    "id": 88,
+    "name": "Jaguar"
+  },
+  "jipeng": {
+    "id": 4380,
+    "name": "JINPENG"
+  },
+  "mini": {
+    "id": 122,
+    "name": "Mini"
+  },
+  "lynk-and-co": {
+    "id": 4300,
+    "name": "Lynk & Co"
+  },
+  "hongqi": {
+    "id": 4229,
+    "name": "Hongqi"
+  },
+  "citroen": {
+    "id": 37,
+    "name": "Citroen"
+  },
+  "saab": {
+    "id": 152,
+    "name": "Saab"
+  },
+  "isuzu": {
+    "id": 85,
+    "name": "Isuzu"
+  },
+  "maybach": {
+    "id": 112,
+    "name": "Maybach"
+  },
+  "rox": {
+    "id": 4488,
+    "name": "Rox"
+  },
+  "mg": {
+    "id": 119,
+    "name": "MG"
+  },
+  "great-wall": {
+    "id": 71,
+    "name": "Great Wall"
+  },
+  "geely-galaxy": {
+    "id": 4522,
+    "name": "Geely Galaxy"
+  },
+  "fiat": {
+    "id": 61,
+    "name": "Fiat"
+  },
+  "jaecoo": {
+    "id": 4348,
+    "name": "Jaecoo"
+  },
+  "wuling": {
+    "id": 3774,
+    "name": "Wuling"
+  },
+  "voyah": {
+    "id": 4265,
+    "name": "Voyah"
+  },
+  "datsun": {
+    "id": 47,
+    "name": "Datsun"
+  },
+  "ij": {
+    "id": 219,
+    "name": "ИЖ"
+  },
+  "seat": {
+    "id": 157,
+    "name": "SEAT"
+  },
+  "lincoln": {
+    "id": 102,
+    "name": "Lincoln"
+  },
+  "bentley": {
+    "id": 15,
+    "name": "Bentley"
+  },
+  "moskvich": {
+    "id": 223,
+    "name": "Москвич"
+  },
+  "dong-feng": {
+    "id": 52,
+    "name": "DongFeng"
+  },
+  "buick": {
+    "id": 25,
+    "name": "Buick"
+  },
+  "mercedes-maybach": {
+    "id": 4158,
+    "name": "Mercedes-Maybach"
+  },
+  "gmc": {
+    "id": 69,
+    "name": "GMC"
+  },
+  "samsung": {
+    "id": 148,
+    "name": "Renault Samsung"
+  },
+  "ram": {
+    "id": 4484,
+    "name": "RAM"
+  },
+  "eagle": {
+    "id": 56,
+    "name": "Eagle"
+  },
+  "kaiyi": {
+    "id": 4257,
+    "name": "Kaiyi"
+  },
+  "soueast": {
+    "id": 161,
+    "name": "Soueast"
+  },
+  "baic": {
+    "id": 4186,
+    "name": "BAIC"
+  },
+  "daihatsu": {
+    "id": 44,
+    "name": "Daihatsu"
+  },
+  "bugatti": {
+    "id": 24,
+    "name": "Bugatti"
+  },
+  "maserati": {
+    "id": 111,
+    "name": "Maserati"
+  },
+  "foton": {
+    "id": 64,
+    "name": "Foton"
+  },
+  "jetta": {
+    "id": 4281,
+    "name": "Jetta"
+  },
+  "retro-automobiles": {
+    "id": 3822,
+    "name": "Ретро-автомобили"
+  },
+  "pontiac": {
+    "id": 138,
+    "name": "Pontiac"
+  },
+  "acura": {
+    "id": 2,
+    "name": "Acura"
+  },
+  "avatr": {
+    "id": 4279,
+    "name": "Avatr"
+  },
+  "aito": {
+    "id": 4275,
+    "name": "AITO"
+  },
+  "vis": {
+    "id": 4180,
+    "name": "ВИС"
+  },
+  "rover": {
+    "id": 151,
+    "name": "Rover"
+  },
+  "zhiji": {
+    "id": 4396,
+    "name": "Zhiji"
+  },
+  "baw": {
+    "id": 4178,
+    "name": "BAW"
+  },
+  "smart": {
+    "id": 160,
+    "name": "Smart"
+  },
+  "rolls-royce": {
+    "id": 149,
+    "name": "Rolls-Royce"
+  },
+  "xiaomi": {
+    "id": 4416,
+    "name": "Xiaomi"
+  },
+  "denza": {
+    "id": 4216,
+    "name": "Denza"
+  },
+  "hafei": {
+    "id": 72,
+    "name": "Hafei"
+  },
+  "luaz": {
+    "id": 222,
+    "name": "ЛуАЗ"
+  },
+  "baojun": {
+    "id": 4316,
+    "name": "Baojun"
+  },
+  "xpeng": {
+    "id": 4200,
+    "name": "Xpeng"
+  },
+  "alfa-romeo": {
+    "id": 3,
+    "name": "Alfa Romeo"
+  },
+  "leapmotor": {
+    "id": 4237,
+    "name": "Leapmotor"
+  },
+  "dfsk": {
+    "id": 4263,
+    "name": "DFSK"
+  },
+  "lamborghini": {
+    "id": 95,
+    "name": "Lamborghini"
+  },
+  "hiphi": {
+    "id": 4269,
+    "name": "HiPhi"
+  },
+  "huanghai": {
+    "id": 77,
+    "name": "HuangHai"
+  },
+  "hozon": {
+    "id": 4400,
+    "name": "Hozon"
+  },
+  "maextro": {
+    "id": 4519,
+    "name": "Maextro"
+  },
+  "vortex": {
+    "id": 4291,
+    "name": "Vortex"
+  },
+  "zx": {
+    "id": 193,
+    "name": "ZX"
+  },
+  "scion": {
+    "id": 156,
+    "name": "Scion"
+  },
+  "ferrari": {
+    "id": 60,
+    "name": "Ferrari"
+  },
+  "aston-martin": {
+    "id": 9,
+    "name": "Aston Martin"
+  },
+  "polar-stone": {
+    "id": 4368,
+    "name": "Polar Stone"
+  },
+  "proton": {
+    "id": 4196,
+    "name": "Proton"
+  },
+  "maxus": {
+    "id": 4273,
+    "name": "Maxus"
+  },
+  "zil": {
+    "id": 218,
+    "name": "ЗИЛ"
+  },
+  "zotye": {
+    "id": 192,
+    "name": "Zotye"
+  },
+  "shineray": {
+    "id": 4468,
+    "name": "Shineray"
+  },
+  "wey": {
+    "id": 4344,
+    "name": "Wey"
+  },
+  "mercury": {
+    "id": 117,
+    "name": "Mercury"
+  },
+  "lancia": {
+    "id": 96,
+    "name": "Lancia"
+  },
+  "haima": {
+    "id": 73,
+    "name": "Haima"
+  },
+  "dacia": {
+    "id": 40,
+    "name": "Dacia"
+  },
+  "weltmeister": {
+    "id": 4210,
+    "name": "Weltmeister"
+  },
+  "shuanghuan": {
+    "id": 158,
+    "name": "ShuangHuan"
+  },
+  "lotus": {
+    "id": 103,
+    "name": "Lotus"
+  },
+  "jmc": {
+    "id": 91,
+    "name": "JMC"
+  },
+  "cupra": {
+    "id": 4460,
+    "name": "Cupra"
+  },
+  "livan": {
+    "id": 4392,
+    "name": "Livan "
+  },
+  "kyc": {
+    "id": 4356,
+    "name": "KYC"
+  },
+  "evergrande": {
+    "id": 4340,
+    "name": "Evergrande"
+  },
+  "core-power": {
+    "id": 4304,
+    "name": "Core Power"
+  },
+  "mclaren": {
+    "id": 4267,
+    "name": "McLaren"
+  },
+  "seres": {
+    "id": 4247,
+    "name": "Seres"
+  },
+  "polestar": {
+    "id": 4221,
+    "name": "Polestar"
+  },
+  "roewe": {
+    "id": 4214,
+    "name": "Roewe"
+  },
+  "tagaz": {
+    "id": 226,
+    "name": "ТагАЗ"
+  },
+  "saturn": {
+    "id": 155,
+    "name": "Saturn"
+  },
+  "hengchi": {
+    "id": 4524,
+    "name": "Hengchi"
+  },
+  "guojin": {
+    "id": 4492,
+    "name": "Guojin"
+  },
+  "ineos": {
+    "id": 4456,
+    "name": "Ineos"
+  },
+  "niutron": {
+    "id": 4452,
+    "name": "Niutron"
+  },
+  "vinfast": {
+    "id": 4428,
+    "name": "VinFast"
+  },
+  "forthing": {
+    "id": 4376,
+    "name": "Forthing"
+  },
+  "borgward": {
+    "id": 4352,
+    "name": "Borgward"
+  },
+  "farizon": {
+    "id": 4285,
+    "name": "Farizon"
+  },
+  "bajaj": {
+    "id": 4277,
+    "name": "Bajaj"
+  },
+  "dayun": {
+    "id": 4219,
+    "name": "Dayun"
+  },
+  "hanteng": {
+    "id": 4202,
+    "name": "Hanteng"
+  },
+  "gonow": {
+    "id": 4190,
+    "name": "Gonow"
+  },
+  "raf": {
+    "id": 4174,
+    "name": "РАФ"
+  },
+  "eraz": {
+    "id": 4172,
+    "name": "ЕрАЗ"
+  },
+  "jin-bei": {
+    "id": 3762,
+    "name": "JinBei"
+  },
+  "alpina": {
+    "id": 291,
+    "name": "Alpina"
+  },
+  "changfeng": {
+    "id": 33,
+    "name": "ChangFeng"
+  },
+  "brilliance": {
+    "id": 21,
+    "name": "Brilliance"
+  },
+  "freelander": {
+    "id": 4529,
+    "name": "Freelander"
+  },
+  "abarth": {
+    "id": 4528,
+    "name": "Abarth"
+  },
+  "hycan": {
+    "id": 4521,
+    "name": "Hycan"
+  },
+  "hengrun": {
+    "id": 4520,
+    "name": "Hengrun"
+  },
+  "evolute": {
+    "id": 4518,
+    "name": "Evolute"
+  },
+  "alpine": {
+    "id": 4517,
+    "name": "Alpine"
+  },
+  "kg-mobility": {
+    "id": 4516,
+    "name": "KG Mobility"
+  },
+  "koenigsegg": {
+    "id": 4512,
+    "name": "Koenigsegg"
+  },
+  "jonway": {
+    "id": 4508,
+    "name": "Jonway"
+  },
+  "venturi": {
+    "id": 4504,
+    "name": "Venturi"
+  },
+  "yudo": {
+    "id": 4500,
+    "name": "Yudo"
+  },
+  "dadi": {
+    "id": 4496,
+    "name": "Dadi"
+  },
+  "huawei": {
+    "id": 4476,
+    "name": "Huawei"
+  },
+  "serpento": {
+    "id": 4464,
+    "name": "Serpento"
+  },
+  "landian": {
+    "id": 4448,
+    "name": "Landian"
+  },
+  "luxeed": {
+    "id": 4436,
+    "name": "Luxeed"
+  },
+  "huansu": {
+    "id": 4432,
+    "name": "Huansu"
+  },
+  "jiyue": {
+    "id": 4424,
+    "name": "Jiyue"
+  },
+  "icar": {
+    "id": 4420,
+    "name": "iCar"
+  },
+  "swm": {
+    "id": 4412,
+    "name": "SWM"
+  },
+  "srm": {
+    "id": 4404,
+    "name": "SRM"
+  },
+  "venucia": {
+    "id": 4388,
+    "name": "Venucia"
+  },
+  "leopaard": {
+    "id": 4372,
+    "name": "Leopaard"
+  },
+  "nl": {
+    "id": 4364,
+    "name": "NL"
+  },
+  "vgv": {
+    "id": 4360,
+    "name": "VGV"
+  },
+  "yema": {
+    "id": 4332,
+    "name": "Yema"
+  },
+  "blaval": {
+    "id": 4324,
+    "name": "Blaval"
+  },
+  "fisker": {
+    "id": 4320,
+    "name": "Fisker"
+  },
+  "arcfox": {
+    "id": 4295,
+    "name": "Arcfox"
+  },
+  "im": {
+    "id": 4293,
+    "name": "IM"
+  },
+  "radar": {
+    "id": 4287,
+    "name": "Radar"
+  },
+  "rivian": {
+    "id": 4283,
+    "name": "Rivian"
+  },
+  "aro": {
+    "id": 4271,
+    "name": "Aro"
+  },
+  "wanfeng": {
+    "id": 4261,
+    "name": "Wanfeng"
+  },
+  "karry": {
+    "id": 4255,
+    "name": "Karry"
+  },
+  "ora": {
+    "id": 4245,
+    "name": "Ora"
+  },
+  "ds": {
+    "id": 4243,
+    "name": "DS"
+  },
+  "enovate": {
+    "id": 4241,
+    "name": "Enovate"
+  },
+  "skywell": {
+    "id": 4227,
+    "name": "Skywell"
+  },
+  "sol": {
+    "id": 4223,
+    "name": "Sol"
+  },
+  "hawtai": {
+    "id": 4217,
+    "name": "Hawtai"
+  },
+  "nio": {
+    "id": 4212,
+    "name": "Nio"
+  },
+  "maple": {
+    "id": 4208,
+    "name": "Maple"
+  },
+  "metrocab": {
+    "id": 4204,
+    "name": "Metrocab"
+  },
+  "mahindra": {
+    "id": 4198,
+    "name": "Mahindra"
+  },
+  "alha": {
+    "id": 4194,
+    "name": "Alga"
+  },
+  "lucid": {
+    "id": 4191,
+    "name": "Lucid"
+  },
+  "santana": {
+    "id": 4184,
+    "name": "Santana"
+  },
+  "derways": {
+    "id": 4182,
+    "name": "Derways"
+  },
+  "smz": {
+    "id": 4170,
+    "name": "СМЗ"
+  },
+  "puch": {
+    "id": 4160,
+    "name": "Puch"
+  },
+  "aurus": {
+    "id": 4144,
+    "name": "Aurus"
+  },
+  "xinkai": {
+    "id": 190,
+    "name": "Xinkai"
+  },
+  "tianye": {
+    "id": 174,
+    "name": "Tianye"
+  },
+  "tianma": {
+    "id": 173,
+    "name": "Tianma"
+  },
+  "plymouth": {
+    "id": 137,
+    "name": "Plymouth"
+  },
+  "oldsmobile": {
+    "id": 129,
+    "name": "Oldsmobile"
+  },
+  "luxgen": {
+    "id": 105,
+    "name": "Luxgen"
+  },
+  "iran-khodro": {
+    "id": 83,
+    "name": "Iran Khodro"
+  }
+}

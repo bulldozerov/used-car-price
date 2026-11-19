@@ -39,6 +39,7 @@ wandb/
 catboost_info/
 lightning_logs/
 *.log
+browser-profile/
 
 # Secrets & Environment variables
 .env
