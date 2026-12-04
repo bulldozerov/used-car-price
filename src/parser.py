@@ -424,9 +424,9 @@ def main():
     cli.add_argument('--brands', nargs='+', help='Алиасы марок, например toyota bmw')
     cli.add_argument('--brands-file', type=Path, default=ROOT/'src'/'brands.json')
     cli.add_argument('--headless', action='store_true')
-    cli.add_argument('--output', type=Path, default=ROOT/'data'/'cars_raw.jsonl')
+    cli.add_argument('--output', type=Path, default=ROOT/'data'/'dirty-folder'/'cars_raw.jsonl')
     cli.add_argument('--progress', type=Path)
-    cli.add_argument('--profile', type=Path, default=ROOT/'data'/'browser-profile')
+    cli.add_argument('--profile', type=Path, default=ROOT/'data'/'dirty-folder'/'browser-profile')
     args = cli.parse_args()
     if args.tabs < 1 or args.delay < 0 or args.timeout < 1 or (args.max_pages is not None and args.max_pages < 1):
         cli.error('Некорректные параметры')

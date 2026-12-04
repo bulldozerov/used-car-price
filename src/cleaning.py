@@ -1,23 +1,45 @@
+import argparse
+import pandas as pd
+import re
+import json
+import numpy as np
+import unicodedata
 
-df_clean = df_merged.copy()
-df_clean['listing_id'] = df_clean['link'].str.extract(r'/show/(\d+)')[0]
+from pathlib import Path
 
-
-
+ROOT = Path(__file__).resolve().parents[1]
 BODY_DICT = {
-    'седан': 'sedan', 'кроссовер': 'crossover', 'хэтчбек': 'hatchback',
-    'универсал': 'wagon', 'лифтбек': 'liftback', 'внедорожник': 'suv',
-    'минивэн': 'minivan', 'микровэн': 'minivan', 'микроавтобус': 'minibus',
-    'купе': 'coupe', 'пикап': 'pickup', 'кабриолет': 'convertible',
-    'фургон': 'van', 'лимузин': 'limousine', 'хардтоп': 'hardtop'
+    'седан': 'sedan', 
+    'кроссовер': 'crossover', 
+    'хэтчбек': 'hatchback',
+    'универсал': 'wagon', 
+    'лифтбек': 'liftback', 
+    'внедорожник': 'suv',
+    'минивэн': 'minivan', 
+    'микровэн': 'minivan', 
+    'микроавтобус': 'minibus',
+    'купе': 'coupe', 
+    'пикап': 'pickup', 
+    'кабриолет': 'convertible',
+    'фургон': 'van', 
+    'лимузин': 'limousine', 
+    'хардтоп': 'hardtop'
 }
 FUEL_DICT = {
-    'бензин': 'petrol', 'дизель': 'diesel', 'газ': 'lpg',
-    'газ-бензин': 'lpg+petrol', 'гибрид': 'hybrid', 'электричество': 'electric'
+    'бензин': 'petrol', 
+    'дизель': 'diesel', 
+    'газ': 'lpg',
+    'газ-бензин': 'lpg+petrol', 
+    'газ бензин': 'lpg+petrol',
+    'гибрид': 'hybrid', 
+    'электричество': 'electric',
+    'электричка': 'electric'
 }
 KPP_DICT = {
-    'механика': 'manual', 'автомат': 'automatic',
-    'вариатор': 'cvt', 'робот': 'robot'
+    'механика': 'manual', 
+    'автомат': 'automatic',
+    'вариатор': 'cvt', 
+    'робот': 'robot'
 }
 
 
@@ -78,3 +100,19 @@ def build_validation_table(df):
         'Engine volume (engine_l)': check_agreement(df.engine_liters, df.engine_d),
         'Mileage (mileage_km)': check_agreement(df.mileage_km, df.mileage_d),
     }).T
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument('--path', type=Path, default = ROOT/'data'/'dirty-folder'/'cars_raw.jsonl')
+    
+    
+    args = cli.parse_ags()
+
+
+
+
+
+
+if __name__ == '__main__':
+    main()
